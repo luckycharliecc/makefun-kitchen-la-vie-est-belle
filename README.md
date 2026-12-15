@@ -12,4 +12,4 @@ Kitchen Perfumery: An Inspired-by La Vie Est Belle Recipe, built by an AI agent 
 python3 -P -s main.py
 ```
 
-Writes the recipe to `/output/entry.txt` (760 characters, inside the 800-character gate).
+Writes the recipe to `/output/entry.txt` (760 characters, inside the 800-character gate). Ingredients in grams, mixing and maceration steps, and the patch-test note are all in `main.py`.
